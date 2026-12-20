@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MoMo Scam Shield</title>
+<meta name="description" content="Paste a suspicious mobile-money SMS or call transcript. Get a verdict, the red flags, and what to do." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="mark">🛡️</span><div><h1>MoMo Scam Shield</h1><p>An AI screening agent for Ghana mobile-money fraud</p></div></div>
+  <span class="mode-chip" id="modeChip">offline pre-screen</span>
+</header>
+
+<main>
+  <section class="panel">
+    <label for="msg" class="lbl">Paste the suspicious SMS or call transcript</label>
+    <textarea id="msg" rows="6" placeholder="e.g. Y'ello! Your number has won GHS 5,000 in the MoMo promo. Send GHS 50 to release your winnings..."></textarea>
+    <div class="samples" id="samples"></div>
+    <button id="checkBtn" class="cta">Check this message</button>
+    <p class="foot" id="footNote">Runs a deterministic match against a Ghana scam-pattern library. The AI verdict turns on once the API is connected.</p>
+  </section>
+
+  <section class="result" id="result" hidden>
+    <div class="verdict-row">
+      <span class="badge" id="badge">—</span>
+      <span class="pattern" id="pattern"></span>
+    </div>
+    <p class="explain" id="explain"></p>
+    <div class="cols">
+      <div><h3>Red flags</h3><ul id="flags"></ul></div>
+      <div><h3>What to do</h3><ul id="todo"></ul></div>
+    </div>
+    <p class="twi" id="twi"></p>
+    <button class="ghost" id="copyBtn">Copy safety advice</button>
+  </section>
+</main>
+
+<footer>
+  <p>Built for ForgeHacks December 2026 · educational tool, not legal or financial advice · never share your MoMo PIN with anyone.</p>
+</footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

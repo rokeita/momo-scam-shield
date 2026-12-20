@@ -1,0 +1,82 @@
+[
+  {
+    "id": "wrong-send-flip",
+    "name": "MoMo 'wrong send' flip",
+    "kind": "refund scam",
+    "keywords": ["wrongly sent", "wrong send", "sent you money by mistake", "send it back", "refund me", "reverse the money", "I mistakenly sent"],
+    "red_flags": ["Pressure to return money you never received", "Fake transaction alert (check your actual balance, not the SMS)", "Urgency: act now or else"],
+    "safe_response": "Never send money back on the strength of an SMS alert. Check your own MoMo balance first, and report the number by forwarding the SMS to your telco's fraud line."
+  },
+  {
+    "id": "fake-promo",
+    "name": "Fake telco promotion / prize claim",
+    "kind": "prize scam",
+    "keywords": ["you have won", "congratulations you have won", "promo", "momo 10x", "winner", "claim your prize", "lucky winner"],
+    "red_flags": ["You cannot win a promo you never entered", "Genuine telcos never ask you to pay or send MoMo to release a prize", "Asks for a fee, code, or PIN to 'release' winnings"],
+    "safe_response": "Real promotions never charge you to claim a prize. Do not send money or share your MoMo PIN; verify any promo on the telco's official channels."
+  },
+  {
+    "id": "sim-block-threat",
+    "name": "SIM / account deactivation threat",
+    "kind": "urgency scam",
+    "keywords": ["your sim will be blocked", "sim will be deactivated", "your line will be blocked", "your account will be closed", "re-register your sim", "your momo account is on hold", "verify now"],
+    "red_flags": ["Threat of losing your line or account today", "Link or number to 'verify' your details", "Asks for MoMo PIN, ID details, or an OTP"],
+    "safe_response": "Telcos and banks never take your PIN or OTP by call, SMS or link. Ignore the message, and if you are worried, verify by calling the official customer line yourself."
+  },
+  {
+    "id": "reversal-agent-fee",
+    "name": "Fake reversal agent / 'customer care' fee",
+    "kind": "impersonation scam",
+    "keywords": ["customer care", "reversal", "to reverse this transaction", "processing fee", "call this number to reverse", "mom o agent", "reversal fee"],
+    "red_flags": ["A stranger offers to reverse a transaction for a fee", "Claims to be MoMo customer care on a personal number", "Requests an approval code or PIN"],
+    "safe_response": "Reversals are handled inside the official MoMo app or by the telco's official line, and they are free. Never pay a 'reversal fee' to anyone."
+  },
+  {
+    "id": "elevy-refund",
+    "name": "E-levy / government refund lure",
+    "kind": "phishing",
+    "keywords": ["e-levy refund", "levy refund", "government refund", "covid loan", " stimulus", "relief fund", "ghana card link your", "link your ghana card"],
+    "red_flags": ["Free government money that needs your PIN first", "Link that goes to a non-official website", "Asks for Ghana Card, MoMo PIN or bank details"],
+    "safe_response": "Government refunds never require your MoMo PIN. Do not tap the link or share ID details; check official government channels instead."
+  },
+  {
+    "id": "advance-fee-job",
+    "name": "Advance-fee job or visa offer",
+    "kind": "advance-fee scam",
+    "keywords": ["job offer", "recruitment fee", "pay for your", "visa processing", "agents fee", "registration fee", "work permit", "you have been selected for"],
+    "red_flags": ["A job you never applied for, with a fee to start", "Payment by MoMo to a personal number", "Too-good salary with instant start"],
+    "safe_response": "Real employers do not collect recruitment fees by MoMo. Verify the company independently before paying anything."
+  },
+  {
+    "id": "courier-parcel",
+    "name": "Fake courier / parcel holding fee",
+    "kind": "delivery scam",
+    "keywords": ["your parcel is on hold", "delivery fee", "customs", "clear your package", "courier", "your package contains", "pay before delivery"],
+    "red_flags": ["A parcel you are not expecting", "Payment demanded before delivery", "Claims from police or customs, pressure to pay fast"],
+    "safe_response": "Genuine couriers let you pay on delivery and never ask for MoMo to 'clear' a parcel. Do not pay; verify with the courier's official line."
+  },
+  {
+    "id": "double-money",
+    "name": "Double-your-money / forex flip",
+    "kind": "investment scam",
+    "keywords": ["double your money", "forex", "flip", "invest and earn", "guaranteed profit", "10x your", "binary trading", "send 100 get 200"],
+    "red_flags": ["Guaranteed returns in minutes or hours", "Payment to a personal MoMo number", "Screenshots of fake profits as proof"],
+    "safe_response": "No honest investment doubles MoMo in an hour. Treat every 'flip' pitch as a scam and keep your money."
+  },
+  {
+    "id": "loan-harassment",
+    "name": "Predatory loan app / fake loan offer",
+    "kind": "loan scam",
+    "keywords": ["instant loan", "loan approved", "no collateral", "get a loan now", "loan repayment overdue", "your contacts will be", "we will publish your"],
+    "red_flags": ["Loan approved without applying", "Threats to contact your phone contacts or publish your photos", "Demands repayment of a loan you never took"],
+    "safe_response": "Do not pay or share contacts. Report the app to the National Communications Authority and block the number; never take a loan whose terms you cannot see."
+  },
+  {
+    "id": "fake-alert-payment",
+    "name": "Fake payment alert before goods or service",
+    "kind": "payment scam",
+    "keywords": ["i have sent the money", "payment made", "check your momo", "i've paid", "alert shows", "screenshot of payment"],
+    "red_flags": ["Buyer insists payment is done but asks you to release goods now", "Alert SMS arrives before the money is in YOUR balance", "Screenshot that is easy to fake"],
+    "safe_response": "Confirm the money is actually in your MoMo balance (or you received the official credit SMS with the right reference) before releasing goods."
+  }
+]
