@@ -30,7 +30,12 @@ function render(res, offline) {
   const fill = (id, arr) => { $(id).innerHTML = (arr || []).map(x => `<li>${x}</li>`).join(""); };
   fill("flags", res.red_flags);
   fill("todo", res.what_to_do);
-  $("twi").textContent = res.twi_summary ? "Twi: " + res.twi_summary : "";
+  const flags = $("flags"), todoEl = $("todo");
+  const twiEl = $("twi");
+  twiEl.textContent = res.twi_summary ? "Twi: " + res.twi_summary : "";
+  twiEl.style.display = res.twi_summary ? "" : "none";
+  const colsEl = document.querySelector("#result .cols");
+  colsEl.style.display = (flags.children.length || todoEl.children.length) ? "" : "none";
   $("footNote").textContent = offline
     ? "Offline pre-screen verdict from the pattern library. The live AI verdict is unavailable right now."
     : res.source === "ai" ? "AI verdict" + (res.verified_by_second_pass ? ", double-checked by a second pass" : "") + "."
